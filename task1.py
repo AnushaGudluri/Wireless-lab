@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
 # Task 1: Mininet-WiFi roaming and UDP test
-import matplotlib
-matplotlib.use("TkAgg")
-import matplotlib.pyplot as plt
-
 from mininet.log import setLogLevel
 from mn_wifi.net import Mininet_wifi
 from mn_wifi.cli import CLI
@@ -49,9 +45,7 @@ def main():
         ap1.start([])
         ap2.start([])
 
-        # Show any figure created by Mininet-WiFi without blocking the CLI.
-        plt.show(block=False)
-        plt.pause(0.1)
+        # Mininet-WiFi manages its own graph.
         CLI(net)
     finally:
         net.stop()
