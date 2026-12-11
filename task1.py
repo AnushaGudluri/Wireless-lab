@@ -15,22 +15,26 @@ def main():
     try:
         sta1 = net.addStation('sta1', ip='192.168.10.1/24',
                               mac='02:00:00:00:00:01',
-                              position='20,25,0', passwd=STUDENT_ID,
-                              encrypt='wpa2', min_v=1, max_v=5)
+                              position='20,25,0', #passwd=STUDENT_ID,
+                              #encrypt='wpa2', 
+                              min_v=1, max_v=5)
         udp = net.addStation('udp', ip='192.168.10.2/24',
                              mac='02:00:00:00:00:02',
-                             position='65,20,0', passwd=STUDENT_ID,
-                             encrypt='wpa2')
+                             position='65,20,0', #passwd=STUDENT_ID,
+                             #encrypt='wpa2'
+                            )
         ap1 = net.addAccessPoint('ap1', ssid='AS-AP1', mode='g',
                                  channel='1', position='20,30,0',
                                  mac='02:00:00:00:00:03', range=35,
-                                 model='DI524', passwd=STUDENT_ID,
-                                 encrypt='wpa2', failMode='standalone')
+                                 model='DI524', #passwd=STUDENT_ID,
+                                 #encrypt='wpa2', 
+                                 failMode='standalone')
         ap2 = net.addAccessPoint('ap2', ssid='AS-AP2', mode='g',
                                  channel='6', position='60,30,0',
                                  mac='02:00:00:00:00:04', range=35,
-                                 model='DI524', passwd=STUDENT_ID,
-                                 encrypt='wpa2', failMode='standalone')
+                                 model='DI524', #passwd=STUDENT_ID,
+                                 #encrypt='wpa2', 
+                                 failMode='standalone')
         net.setPropagationModel(model='logDistance', exp=3)
         net.configureWifiNodes()
         net.addLink(ap1, ap2)
