@@ -2,6 +2,9 @@
 #!/usr/bin/env python3
 
 # Task 1: Mininet-WiFi roaming and UDP test
+import matplotlib
+
+matplotlib.use('TkAgg')
 
 from mn_wifi.net import Mininet_wifi
 from mn_wifi.cli import CLI
